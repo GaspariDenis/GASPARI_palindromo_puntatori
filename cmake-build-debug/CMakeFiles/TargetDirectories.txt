@@ -1,0 +1,3 @@
+/home/denis/Scrivania/GASPARI_palindromo_puntatori/cmake-build-debug/CMakeFiles/GASPARI_palindromo_puntatori.dir
+/home/denis/Scrivania/GASPARI_palindromo_puntatori/cmake-build-debug/CMakeFiles/edit_cache.dir
+/home/denis/Scrivania/GASPARI_palindromo_puntatori/cmake-build-debug/CMakeFiles/rebuild_cache.dir
